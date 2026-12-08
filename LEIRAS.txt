@@ -1,0 +1,27 @@
+﻿BRNO TRANSIT (2026) – MAGYARÍTÁS V1.0 BETA
+
+Készítette: By: Atti
+Discord: dekatm
+
+Nem hivatalos, ingyenes rajongói fordítás.
+
+Állapot: 274 módosított szövegsor a 300-ból. A többi változatlan.
+A teljes változat játékbeli tesztelése még hátravan. A menüteszt sikeres volt.
+A fordítás helyenként rövidített, ékezet nélküli vagy pontatlan lehet.
+
+TELEPÍTÉS (Windows)
+1. Zárd be a játékot. Készíts külön biztonsági másolatot az eredeti krtek.dat fájlról.
+2. A ZIP-et bontsd ki. A Magyaritas.ps1 és Telepites.bat fájlokat másold a játék főmappájába (a BrnoTransit.exe és krtek.dat mellé).
+3. Az eredeti, módosítatlan krtek.dat legyen a helyén.
+4. Futtasd a Telepites.bat fájlt. Rendszergazdai jogosultság nem szükséges, ha a mappa írható. A BAT a mellékelt PowerShell-szkriptet futtatja, az adott folyamatban Bypass beállítással.
+5. Sikeres telepítés után indítsd el a játékot, és válaszd az English nyelvet.
+
+VISSZAÁLLÍTÁS
+Zárd be a játékot. A krtek.dat.teljesbackup fájlt másold külön biztonságos helyre, majd annak másolatát nevezd át krtek.dat-ra, és cseréld le vele a módosított fájlt. Ha tesztverzióból telepítettél, a mentés azt tartalmazza; a teljesen eredeti fájlt a külön mentésből állítsd vissza.
+
+HIBÁK
+Ismeretlen adatfájl: a telepítő csak két ismert fájl-ellenőrzőösszeget fogad el. Más játékverzió nem támogatott.
+Már van teljesbackup: a mentést őrizd meg külön helyen, és csak az eredeti fájl visszaállítása után próbáld újra.
+Ha a játék nem indul, állítsd vissza az eredetit.
+
+A csomag nem tartalmazza a játék futtatható állományát vagy teljes adatfájlját. A játék jogai a jogosultaké. A közzététel előtt ellenőrizd a játék fordításokra és módosításokra vonatkozó feltételeit.
